@@ -13,7 +13,7 @@
 예시) dev - sidedish(기능별 브랜치) - 커밋(기능별)
 ```
 - 로컬에서 기능별로 브랜치를 만들어서 PR을 보냄.
-- (우리끼리) 작업 한 후 merge 할 때는 -no-ff 옵션으로 해서 feature의 기록을 남긴다.
+- 작업 한 후 fetch와 merge로 커밋 기록을 남긴다.
 (참고: http://dogfeet.github.io/articles/2011/a-successful-git-branching-model.html)
 
 ## 커밋 컨벤션
