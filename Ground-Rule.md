@@ -11,7 +11,7 @@
   - dev: 개발용 브랜치   
   - feature_#{ISSUE_NUMBER}: 개발용 브랜치
 ```
-예시) dev - sidedish(기능별 브랜치) - 커밋(기능별)
+예시) dev - feature_#7(이슈 단위 브랜치) - 커밋
 ```
 - 로컬에서 기능별로 브랜치를 만들어서 PR을 보냄.
 - 작업 한 후 fetch와 merge로 커밋 기록을 남긴다.
