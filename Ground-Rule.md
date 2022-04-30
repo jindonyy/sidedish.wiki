@@ -15,6 +15,7 @@
 ```
 - 로컬에서 기능별로 브랜치를 만들어서 PR을 보냄.
 - 작업 한 후 fetch와 merge로 커밋 기록을 남긴다.
+
 (참고: http://dogfeet.github.io/articles/2011/a-successful-git-branching-model.html)
 
 ## 커밋 컨벤션
